@@ -1,0 +1,25 @@
+:root {
+
+  --bg-primary-color:#0f0f0f;
+  --bg-secondary-color:#1f1f1f;
+  --bg-surface:#2b2b2b;
+
+  --bg-danger-color:#e53935;
+  --bg-success-color:#26a269;
+
+  --text-primary:#c0c4c7;
+  --text-muted:#d5d3d3;
+
+  --padding-sm:.5rem;
+  --padding-md:1rem;
+  --padding-lg:1.5rem;
+  --padding-xl:2rem;
+
+  --gutter-sm:.5rem;
+  --gutter-md:1rem;
+  --gutter-lg:1.5rem;
+
+  --radius-sm:6px;
+  --radius-md:10px;
+  --radius-lg:14px;
+}
